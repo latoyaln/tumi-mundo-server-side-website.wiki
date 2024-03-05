@@ -1,0 +1,23 @@
+Welcome to the tumi mundo server side website wiki!
+
+
+## Navigatie
+
+In deze repository doorloop ik de development lifecycle.
+
+*  [Analyseren 🧐](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/1.-Analyseren)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/2.-Ontwerpen)
+*  [Bouwen 🔧](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/3.-Bouwen)
+*  [Integreren 📤](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/4.-Integreren)
+*  [Testen 🔬](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/5.-Testen)
+
+
+### De opdracht:
+
+In deze repository los ik het volgende probleem op voor Tumi Mundo:
+Vertaal het reeds bestaande grafische design naar een web applicatie of mobiele website die eindgebruikers in staat stelt de om de content van de methode af te kunnen spelen en die de onderzoekers in staat stelt data te verzamelen over het gebruik van de methode en de progressie die de kinderen maken. Tijdens deze eerste fase van de methode zal de focus liggen op het afspelen van taal verhalen en het doen van simpele attentie testjes.
+
+Deze repository is opgelost als ik:
+
+
+
